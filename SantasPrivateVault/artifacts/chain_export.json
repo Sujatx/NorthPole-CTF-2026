@@ -1,0 +1,139 @@
+{
+  "network": "northpole-testnet (chainId 1225)",
+  "exportedBy": "Workshop Block Explorer v2.3",
+  "contract": {
+    "address": "0x6a55e73207745999c5e2628f76459baa94fff142",
+    "name": "SantaVault",
+    "compiler": "solc 0.8.24",
+    "optimizer": false,
+    "verified": true,
+    "abi": [
+      {
+        "type": "constructor",
+        "inputs": [
+          {
+            "name": "_secret",
+            "type": "string"
+          }
+        ]
+      },
+      {
+        "type": "function",
+        "name": "owner",
+        "inputs": [],
+        "outputs": [
+          {
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view"
+      },
+      {
+        "type": "function",
+        "name": "locked",
+        "inputs": [],
+        "outputs": [
+          {
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view"
+      },
+      {
+        "type": "function",
+        "name": "unlockAttempts",
+        "inputs": [],
+        "outputs": [
+          {
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view"
+      },
+      {
+        "type": "function",
+        "name": "unlock",
+        "selector": "0xa96ce7aa",
+        "inputs": [
+          {
+            "name": "guess",
+            "type": "string"
+          }
+        ],
+        "outputs": [],
+        "stateMutability": "nonpayable"
+      },
+      {
+        "type": "event",
+        "name": "Unlocked",
+        "inputs": [
+          {
+            "name": "by",
+            "type": "address",
+            "indexed": false
+          }
+        ]
+      }
+    ]
+  },
+  "transactions": [
+    {
+      "description": "Contract creation",
+      "hash": "0x6f9add4a3bf439a179ce66eba0347ebaa2e00ac0a0a0aac92851d0117986dcc9",
+      "blockNumber": 21487310,
+      "from": "0xe1678bbe72289e21c5b25079ff0fc934e8f0edcf",
+      "to": null,
+      "contractAddress": "0x6a55e73207745999c5e2628f76459baa94fff142",
+      "value": "0",
+      "status": "0x1",
+      "timestamp": "2026-12-01T08:00:12Z",
+      "input": "0x6080604052600180546001600160a01b03191690911790553480156200002657600080fd5b5060405162000c9d739a76926fe7e55b66039f6d4be32fbf5cbbb5026a868082f86c3e8e54b1028235dc9f1861b7d2d739bcbfa895ee0620fe757d29d2a428448624c2f49389ca8949fef3a96e9733049eaa9f8b63bf814ea4171b2e403890316303037ee77e991a6bb9dcd933beb9aa99d72198a01d4fee850e0f300ea0c89b05208259aa16f9464fe3affa11220ced8b020904866759ad68d2571acc8c6786f31fa0622a19d1ef6a3a615177e1014f393475ea1dc4b0ce6e8478f8a68f714c0e0ddac96137b3e708ee7842e154508c92debe89de031c03f805c466b9f9faeaf41b46d4052fdbdfb7a414c0dce52c04e94a384fe6e4d5769994eb029d6b6df8b90e8290dea3a13af78e6da60614241ece3cdfc833d29d14789c61e1ee143b7472461dff6b9712bd426baff4b548074aebafeb174a0c8fc48db3b52e6210908f8da14623dc2ca8e14ae6d57c60eaa95a82953da9b9c7cb8e66fa4c57722d8a2e8b33f20debfbfa48d14fc609a2427e1f0f42019c46bc78eb7131e655989b4d2e501473dba13043553895f5a523252cbf5c220b0352d933434a4de3dd859030ae44f9535556de259dc77d2a32cae9f0a30bf22df2f7ceb06c6f98c32eb807feea1aa2cb6fd0dc396c346c9ca18b2160f79ffdfa4eab0729fa1aaf6b30c23eac07d12b9a7006f5f2376caa0b6599daae831c474183c0e916e49a553505526396d21f8dd0e01da2d8be1c09020f8b3add9c116fea0596d8c601cf8335fb3b8e8da5fc7f5e0d9b350d2f26ee440811564246667b3cf9221d81f6c2e0cf4c676b18136ee4c0782f064ee8b9376485fbe108b778ef5fe6eb944a169a7dfb72714a35e3ea5d7d31337e8ef2ca3678f7af07d24c88d6ecf97624fed20e804d4c1c0ad5a68c2e633dcd8e0e6fe6bbf3817327063fdee139725c3c8764366786381c9581a4d4fe2a1b3ea0c604fbf03d6aa002a39c685a60dbf3ec7a92a407d0ff1fb30298065992d1f312acdbd90e5cba6f6fa925914b3663042400000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001f4861636b467572797b707231763474335f31735f6e30745f7333637233747d00"
+    },
+    {
+      "description": "Contract call",
+      "hash": "0xce8a62afe8f946a2d0924ead5640a0d91cc5d3edb81cc63892c785cd7aa0c7aa",
+      "blockNumber": 21487350,
+      "from": "0x94937c0baa97af62c42b9a50464ca53e4fb0825d",
+      "to": "0x6a55e73207745999c5e2628f76459baa94fff142",
+      "value": "0",
+      "status": "0x0",
+      "timestamp": "2026-12-03T10:20:00Z",
+      "revertReason": "Naughty!",
+      "input": "0xa96ce7aa000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000106d696c6b5f616e645f636f6f6b69657300000000000000000000000000000000"
+    },
+    {
+      "description": "Contract call",
+      "hash": "0x054557415cbb02bd1cce3099f1e87f2104cc7908ad5a576acc3007e469df4e63",
+      "blockNumber": 21487407,
+      "from": "0x94b0fe3ec41e207c22049106f8998ff7e5137e23",
+      "to": "0x6a55e73207745999c5e2628f76459baa94fff142",
+      "value": "0",
+      "status": "0x0",
+      "timestamp": "2026-12-04T11:21:01Z",
+      "revertReason": "Naughty!",
+      "input": "0xa96ce7aa0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000a7275646f6c706831323300000000000000000000000000000000000000000000"
+    },
+    {
+      "description": "Contract call",
+      "hash": "0x524d96f15c9b30234afc68d0fa3868ca700a8dd0f2b04d04a476c8ba8eec4b32",
+      "blockNumber": 21487481,
+      "from": "0x28913bd2d48857d844d47bd04cd29a82525a8802",
+      "to": "0x6a55e73207745999c5e2628f76459baa94fff142",
+      "value": "0",
+      "status": "0x0",
+      "timestamp": "2026-12-05T12:22:02Z",
+      "revertReason": "Naughty!",
+      "input": "0xa96ce7aa00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000007486f486f486f2100000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "storageSnapshot": {
+    "method": "eth_getStorageAt",
+    "block": 21487482,
+    "slots": {
+      "0x0": "0x000000000000000000000001e1678bbe72289e21c5b25079ff0fc934e8f0edcf",
+      "0x1": "0x0000000000000000000000000000000000000000000000000000000000000003",
+      "0x2": "0x4861636b467572797b707231763474335f31735f6e30745f7333637233747d3e",
+      "0x3": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  }
+}
